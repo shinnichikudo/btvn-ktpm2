@@ -1,0 +1,8 @@
+{
+  "name": "thong-bao-dang-ky-mon",
+  "version": "1.0.0",
+  "description": "4 chuong trinh nho dung RabbitMQ cho thong bao dang ky mon",
+  "dependencies": {
+    "amqplib": "^0.10.5"
+  }
+}
